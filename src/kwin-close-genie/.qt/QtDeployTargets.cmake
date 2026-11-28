@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_kwin4_effect_closegenie_FILE /home/omkar/.gemini/antigravity/scratch/kwin-close-genie/build/kwin4_effect_closegenie.so)
+set(__QT_DEPLOY_TARGET_kwin4_effect_closegenie_TYPE MODULE_LIBRARY)

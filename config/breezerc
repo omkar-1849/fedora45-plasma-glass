@@ -1,0 +1,11 @@
+[Common]
+OutlineEnabled=false
+OutlineIntensity=OutlineOff
+RoundedCorners=false
+ShadowSize=ShadowLarge
+
+[Style]
+MenuOpacity=82
+
+[Windeco]
+BorderSize=BorderNone

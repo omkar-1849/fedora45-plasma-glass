@@ -1,0 +1,18 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Apple Desktop Hero"
+            }
+        ],
+        "Category": "Date and Time",
+        "Description": "Apple Sonoma-style floating hero clock, date, greeting, and frosted system stat pills",
+        "Icon": "preferences-desktop-clock",
+        "Id": "com.apple.desktophero",
+        "License": "GPL-2.0-or-later",
+        "Name": "Apple Desktop Hero",
+        "Version": "1.0.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,16 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Custom Pill Glass"
+            }
+        ],
+        "Category": "Plasma Theme",
+        "Description": "Breeze Dark with translucent pill-shaped floating dock panels",
+        "Id": "pill-glass",
+        "License": "GPL-2.0-or-later",
+        "Name": "Pill Glass",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "5.0"
+}

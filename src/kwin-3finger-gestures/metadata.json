@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Custom"
+            }
+        ],
+        "Category": "Window Management",
+        "Description": "Windows-style 3-finger touchpad swipes: Left/Right Alt+Tab, Down/Up Show Desktop",
+        "EnabledByDefault": true,
+        "Icon": "preferences-desktop-gestures-touch",
+        "Name": "Three-Finger Touchpad Gestures"
+    }
+}

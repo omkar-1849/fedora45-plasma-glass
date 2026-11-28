@@ -1,0 +1,22 @@
+[General]
+Order=antigravity-titlebar,chatgpt-titlebar
+
+[antigravity-titlebar]
+Description=Antigravity native titlebar
+Enabled=true
+decorationpolicy=server
+decorationpolicyrule=2
+noborder=false
+types=1
+wmclass=antigravity
+wmclassmatch=1
+
+[chatgpt-titlebar]
+Description=ChatGPT native titlebar
+Enabled=true
+decorationpolicy=server
+decorationpolicyrule=2
+noborder=false
+types=1
+wmclass=Chatgpt
+wmclassmatch=1

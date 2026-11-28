@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "KWin/Effect",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Apple Popups"
+            }
+        ],
+        "Category": "Appearance",
+        "Description": "Smooth Apple-style scale, glide, and fade transition for popup menus",
+        "EnabledByDefault": false,
+        "Icon": "preferences-system-windows-effect-fadingpopups",
+        "Id": "applepopups",
+        "License": "GPL-2.0-or-later",
+        "Name": "Apple Popups"
+    },
+    "X-KDE-Ordering": 60,
+    "X-Plasma-API": "javascript"
+}

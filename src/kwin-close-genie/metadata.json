@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Custom"
+            }
+        ],
+        "Category": "Appearance",
+        "Description": "Sucks closing windows smoothly into their close button with a Magic Lamp funnel warp",
+        "EnabledByDefault": true,
+        "Icon": "preferences-system-windows-effect-magiclamp",
+        "Name": "Magic Close (Into ×)"
+    }
+}

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Service
+Actions=openInTerminal;
+MimeType=inode/directory;
+X-KDE-MaxNumberOfUrls=1
+X-KDE-AuthorizeAction=shell_access
+X-KDE-Priority=TopLevel
+
+[Desktop Action openInTerminal]
+Name=Open in Terminal
+Icon=utilities-terminal
+Exec=konsole --workdir %f

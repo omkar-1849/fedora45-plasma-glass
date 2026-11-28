@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Antigravity Customizer"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Liquid Glass dock hover lift, elastic vertical stretch, and neighbor wave effect for Icons-only Task Manager.",
+        "EnabledByDefault": true,
+        "Icon": "preferences-desktop-effects",
+        "Id": "com.liquidglass.dockfx",
+        "License": "GPL-3.0-or-later",
+        "Name": "Liquid Glass Dock FX",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

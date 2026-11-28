@@ -1,0 +1,9 @@
+/home/omkar/.gemini/antigravity/scratch/kwin-3finger-gestures/build/CMakeFiles/kwin4_effect_threefinger.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-3finger-gestures/build/CMakeFiles/edit_cache.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-3finger-gestures/build/CMakeFiles/rebuild_cache.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-3finger-gestures/build/CMakeFiles/list_install_components.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-3finger-gestures/build/CMakeFiles/install.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-3finger-gestures/build/CMakeFiles/install/local.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-3finger-gestures/build/CMakeFiles/install/strip.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-3finger-gestures/build/CMakeFiles/kwin4_effect_threefinger_autogen_timestamp_deps.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-3finger-gestures/build/CMakeFiles/kwin4_effect_threefinger_autogen.dir

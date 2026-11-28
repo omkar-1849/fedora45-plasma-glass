@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/ContainmentActions",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Apple Desktop Menu"
+            }
+        ],
+        "Category": "Containment Actions",
+        "Description": "Tall, compact Apple-style frosted glass floating desktop right-click menu",
+        "EnabledByDefault": true,
+        "Icon": "preferences-desktop-mouse",
+        "License": "GPL-2.0-or-later",
+        "Name": "Apple Glass Menu"
+    }
+}

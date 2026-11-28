@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_kwin4_effect_threefinger_FILE /home/omkar/.gemini/antigravity/scratch/kwin-3finger-gestures/build/kwin4_effect_threefinger.so)
+set(__QT_DEPLOY_TARGET_kwin4_effect_threefinger_TYPE MODULE_LIBRARY)

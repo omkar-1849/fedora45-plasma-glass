@@ -1,0 +1,23 @@
+{
+    "KPackageStructure": "KWin/Effect",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Island Minimize"
+            }
+        ],
+        "Category": "Window Open/Close Animation",
+        "Description": "Flies playing media/browser windows up into the Dynamic Island when minimized, and normal windows to the dock",
+        "EnabledByDefault": false,
+        "Icon": "preferences-system-windows-effect-squash",
+        "Id": "islandminimize",
+        "License": "GPL-2.0-or-later",
+        "Name": "Dynamic Island Minimize"
+    },
+    "X-KDE-Ordering": 60,
+    "X-KWin-Exclusive-Category": "minimize",
+    "X-Plasma-API": "javascript",
+    "org.kde.kwin.effect": {
+        "exclusiveGroup": "minimize"
+    }
+}

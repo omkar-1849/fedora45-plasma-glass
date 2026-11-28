@@ -1,0 +1,31 @@
+[CompactMode]
+IconSize=22
+PreviewSize=48
+
+[ContextMenu]
+ShowCopyMoveMenu=true
+
+[General]
+BrowseThroughArchives=true
+EnlargeSmallPreviews=true
+LockPanels=true
+OpenExternallyCalledFolderInNewTab=true
+ShowStatusBar=0
+ShowToolTips=true
+ShowZoomSlider=true
+TabStyle=FixedSize
+Version=202
+ViewPropsTimestamp=2026,11,27,3,45,33.215
+
+[IconsMode]
+IconSize=64
+MaximumTextLines=2
+PreviewSize=128
+TextWidthIndex=1
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled

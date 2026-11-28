@@ -1,0 +1,9 @@
+/home/omkar/.gemini/antigravity/scratch/kwin-close-genie/build/CMakeFiles/kwin4_effect_closegenie.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-close-genie/build/CMakeFiles/edit_cache.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-close-genie/build/CMakeFiles/rebuild_cache.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-close-genie/build/CMakeFiles/list_install_components.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-close-genie/build/CMakeFiles/install.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-close-genie/build/CMakeFiles/install/local.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-close-genie/build/CMakeFiles/install/strip.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-close-genie/build/CMakeFiles/kwin4_effect_closegenie_autogen_timestamp_deps.dir
+/home/omkar/.gemini/antigravity/scratch/kwin-close-genie/build/CMakeFiles/kwin4_effect_closegenie_autogen.dir

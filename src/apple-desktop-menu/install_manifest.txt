@@ -1,0 +1,1 @@
+/home/omkar/.local/lib64/qt6/plugins/plasma/containmentactions/org.applemenu.so

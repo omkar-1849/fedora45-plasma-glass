@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "KWin/Effect",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Custom Drop Close"
+            }
+        ],
+        "Category": "Window Open/Close Animation",
+        "Description": "Gently drops and fades windows downward when closed",
+        "EnabledByDefault": false,
+        "Icon": "preferences-system-windows-effect-scale",
+        "Id": "dropclose",
+        "License": "GPL",
+        "Name": "Drop Close"
+    },
+    "X-KDE-Ordering": 75,
+    "X-Plasma-API": "javascript"
+}
