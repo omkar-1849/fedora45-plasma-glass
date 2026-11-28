@@ -21,7 +21,7 @@ A macOS / Liquid Glass-inspired **KDE Plasma 6 (Wayland)** desktop setup for **F
 ### 1. Window Animations, Transitions & Effects ([`config/kwinrc`](config/kwinrc))
 Global animation speed is tuned via `AnimationDurationFactor=0.85` in [`config/kdeglobals`](config/kdeglobals).
 
-- **Popups & Open/Close:** `applepopups` (Apple-style scale/glide/fade, 140ms/105ms), `kwin4_effect_closegenie` (290ms), `glide` (160ms), `sheet` (enabled), `dropclose` (included, disabled by default).
+- **Popups & Open/Close:** `applepopups` (instant blur-on-open with `80ms` close fade), `kwin4_effect_closegenie` (290ms), `glide` (160ms), `sheet` (enabled), `dropclose` (included, disabled by default).
 - **Minimize & Window Physics:** `magiclamp` (175ms), `wobblywindows` (`Stiffness=22`, `Drag=86`), `translucency` (`MoveResize=88`), `slide` (`HorizontalGap=40`), `slideback`, `islandminimize` (included, disabled by default).
 - **Corners, Blur, Cube & Gestures:** `kwin4_effect_shapecorners` (squircle corners, `Size=20`, `Squircleness=0.65`), `blur` (`BlurStrength=11`, `NoiseStrength=5`), `cube` (MilkyWay skybox), `kwin4_effect_threefinger`, `mouseclick`.
 
@@ -41,7 +41,7 @@ Global animation speed is tuned via `AnimationDurationFactor=0.85` in [`config/k
 
 ### 5. Theme, Icons, GTK, Konsole & Window Rules
 - **Plasma Theme:** [`pill-glass`](local-share/plasma/desktoptheme/pill-glass/) (Breeze Dark with translucent pill-shaped floating panels).
-- **Widget Style & Window Decorations:** `Darkly` (`darkly` RPM, borderless window frames, `MenuOpacity=82` in [`config/breezerc`](config/breezerc)).
+- **Widget Style & Window Decorations:** `Darkly` (`darkly` RPM, borderless window frames, traffic-light buttons, `MenuOpacity=54` in [`config/darklyrc`](config/darklyrc)).
 - **Icons, Cursor & Fonts:** `Reversal-dark` icons, `Adwaita-Cursor` ([`local-share/icons/Adwaita-Cursor/`](local-share/icons/Adwaita-Cursor/)), `Adwaita Sans` UI font, `Noto Sans Mono` monospace font.
 - **GTK 3 & GTK 4:** Dark theme + custom CSS/colors/window decorations in [`config/gtk-3.0/`](config/gtk-3.0/) and [`config/gtk-4.0/`](config/gtk-4.0/).
 - **Konsole:** `AppleGlass` profile & colorscheme ([`config/konsolerc`](config/konsolerc), [`local-share/konsole/`](local-share/konsole/)).
@@ -72,6 +72,7 @@ Global animation speed is tuned via `AnimationDurationFactor=0.85` in [`config/k
 | `config/konsolerc` | `~/.config/konsolerc` | Sets `AppleGlass.profile` as default Konsole profile |
 | `config/gtk-3.0/`, `config/gtk-4.0/` | `~/.config/gtk-{3,4}.0/` | GTK dark mode, `gtk.css`, `colors.css`, `window_decorations.css` |
 | `config/fontconfig/`, `config/xsettingsd/` | `~/.config/{fontconfig,xsettingsd}/` | Font rendering (`hintslight`, `rgb`) and XSettings/GTK DPI & theme bridge |
+| `config/systemd/user/plasma-plasmashell.service.d/` | `~/.config/systemd/user/plasma-plasmashell.service.d/` | `QT_PLUGIN_PATH` drop-in (`plugins.conf`) so Plasma loads `org.applemenu.so` |
 | `local-share/kwin/effects/` | `~/.local/share/kwin/effects/` | Custom JS/QML KWin effects (`applepopups`, `dropclose`, `islandminimize`) |
 | `local-share/kwin/tabbox/` | `~/.local/share/kwin/tabbox/` | Custom QML task switchers (`ring3d`, `coverswitch`, `flipswitch`) |
 | `local-share/plasma/desktoptheme/pill-glass/` | `~/.local/share/plasma/desktoptheme/pill-glass/` | Custom `pill-glass` Plasma theme SVGs & colors |

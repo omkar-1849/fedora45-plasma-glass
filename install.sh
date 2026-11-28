@@ -21,9 +21,10 @@ done
 
 echo "==> Backing up existing configs to $BACKUP_DIR"
 mkdir -p "$BACKUP_DIR/config" "$BACKUP_DIR/local-share"
-for item in breezerc darklyrc dolphinrc kcminputrc kdeglobals kglobalshortcutsrc konsolerc krunnerrc kscreenlockerrc ksplashrc kwinrc kwinrulesrc plasmarc plasmashellrc plasma-org.kde.plasma.desktop-appletsrc fontconfig gtk-3.0 gtk-4.0 panel-colorizer xsettingsd; do
+for item in breezerc darklyrc dolphinrc kcminputrc kdeglobals kglobalshortcutsrc konsolerc krunnerrc kscreenlockerrc ksplashrc kwinrc kwinrulesrc plasmarc plasmashellrc plasma-org.kde.plasma.desktop-appletsrc fontconfig gtk-3.0 gtk-4.0 panel-colorizer systemd/user/plasma-plasmashell.service.d xsettingsd; do
   if [ -e "$HOME/.config/$item" ]; then
-    cp -a "$HOME/.config/$item" "$BACKUP_DIR/config/"
+    mkdir -p "$BACKUP_DIR/config/$(dirname "$item")"
+    cp -a "$HOME/.config/$item" "$BACKUP_DIR/config/$(dirname "$item")/"
   fi
 done
 for item in icons/Adwaita-Cursor kio/servicemenus/open-in-terminal.desktop konsole kwin/effects kwin/tabbox plasma/desktoptheme/pill-glass plasma/plasmoids; do
@@ -45,7 +46,7 @@ cp -a "$REPO_DIR/wallpapers/twilight-silk.jpg" "$HOME/Pictures/Wallpapers/"
 echo "==> Installing ~/.config files"
 mkdir -p "$HOME/.config"
 cp -a "$REPO_DIR/config/"* "$HOME/.config/"
-sed -i "s|__HOME__|$HOME|g" "$HOME/.config/plasmarc" "$HOME/.config/plasma-org.kde.plasma.desktop-appletsrc" "$HOME/.config/kscreenlockerrc"
+sed -i "s|__HOME__|$HOME|g" "$HOME/.config/plasmarc" "$HOME/.config/plasma-org.kde.plasma.desktop-appletsrc" "$HOME/.config/kscreenlockerrc" "$HOME/.config/systemd/user/plasma-plasmashell.service.d/plugins.conf"
 
 echo "==> Installing ~/.local/share assets"
 mkdir -p "$HOME/.local/share" "$HOME/.icons"
@@ -61,7 +62,8 @@ if [ "$WITH_SYSTEM_PLUGINS" = true ]; then
   sudo cp -a "$REPO_DIR/system-plugins/"*.so /usr/lib64/qt6/plugins/kwin/effects/plugins/
 fi
 
-echo "==> Reloading KWin and Plasma"
+echo "==> Reloading systemd user units, KWin, and Plasma"
+systemctl --user daemon-reload || true
 if command -v qdbus6 >/dev/null 2>&1; then
   qdbus6 org.kde.KWin /KWin reconfigure || true
 fi

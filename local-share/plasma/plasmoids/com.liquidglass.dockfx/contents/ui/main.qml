@@ -61,45 +61,50 @@ PlasmoidItem {
         readonly property bool pillShown: targetTask !== null && targetTask.visible
 
         z: -1
-        width: 62
-        height: 58
+        width: 92
+        height: 66
         x: (hostList ? hostList.x : 0) + (targetTask ? (targetTask.x + (targetTask.width - width) * 0.5) : 0)
-        y: (hostList ? hostList.y : 0) + (hostList ? ((hostList.height - height) * 0.5 - 1) : 6)
+        y: (hostList ? hostList.y : 0) + (hostList ? ((hostList.height - height) * 0.5) : 2)
         opacity: pillShown ? 1.0 : 0.0
         visible: opacity > 0.005
 
-        Rectangle {
+        // Soft feathered elliptical light bloom painted once (zero box or edge behind lifted icon)
+        Canvas {
             anchors.fill: parent
-            radius: 18
-            antialiasing: true
-            gradient: Gradient {
-                GradientStop { position: 0.0; color: "#4278a8ff" }
-                GradientStop { position: 0.45; color: "#246094f6" }
-                GradientStop { position: 1.0; color: "#163b82f6" }
-            }
-
-            // Soft feathered upper glass gloss inside the gliding capsule
-            Rectangle {
-                anchors {
-                    top: parent.top
-                    left: parent.left
-                    right: parent.right
+            renderStrategy: Canvas.Cooperative
+            onVisibleChanged: if (visible) requestPaint()
+            onWidthChanged: if (visible) requestPaint()
+            Component.onCompleted: requestPaint()
+            onPaint: {
+                const ctx = getContext("2d");
+                const w = width;
+                const h = height;
+                if (w <= 0 || h <= 0) {
+                    return;
                 }
-                height: 16
-                radius: 17
-                gradient: Gradient {
-                    GradientStop { position: 0.0; color: "#24ffffff" }
-                    GradientStop { position: 1.0; color: "#00ffffff" }
-                }
+                ctx.clearRect(0, 0, w, h);
+                ctx.save();
+                ctx.translate(w * 0.5, h * 0.5);
+                ctx.scale(1.30, 0.94);
+                const rad = ctx.createRadialGradient(0, 0, 2, 0, 0, 32);
+                rad.addColorStop(0.0, "rgba(224, 242, 254, 0.16)");
+                rad.addColorStop(0.42, "rgba(147, 197, 253, 0.065)");
+                rad.addColorStop(0.75, "rgba(96, 165, 250, 0.018)");
+                rad.addColorStop(1.0, "rgba(56, 189, 248, 0.0)");
+                ctx.fillStyle = rad;
+                ctx.beginPath();
+                ctx.arc(0, 0, 32, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
             }
         }
 
         Behavior on x {
             enabled: gp.animateSlide
-            NumberAnimation { duration: 90; easing.type: Easing.OutQuad }
+            NumberAnimation { duration: 95; easing.type: Easing.OutQuad }
         }
         Behavior on opacity {
-            NumberAnimation { duration: 95; easing.type: Easing.OutCubic }
+            NumberAnimation { duration: 105; easing.type: Easing.OutCubic }
         }
 
         onPillShownChanged: {
@@ -129,16 +134,33 @@ PlasmoidItem {
         anchors.fill: parent
         z: -2
 
-        // Subtle circular spotlight behind active focused window (NO squares!)
-        Rectangle {
+        // Soft feathered bottom-anchored spotlight behind active window (zero shape edges)
+        Canvas {
             anchors.centerIn: parent
-            anchors.verticalCenterOffset: -2
-            width: 54
-            height: 54
-            radius: 27
-            color: "#60a5fa"
-            opacity: hl.isActiveWin ? 0.13 : 0.0
+            anchors.verticalCenterOffset: 2
+            width: 68
+            height: 60
+            opacity: hl.isActiveWin ? 1.0 : 0.0
             visible: opacity > 0.005
+            renderStrategy: Canvas.Cooperative
+            onVisibleChanged: if (visible) requestPaint()
+            onWidthChanged: if (visible) requestPaint()
+            Component.onCompleted: requestPaint()
+            onPaint: {
+                const ctx = getContext("2d");
+                const w = width;
+                const h = height;
+                if (w <= 0 || h <= 0) {
+                    return;
+                }
+                ctx.clearRect(0, 0, w, h);
+                const rad = ctx.createRadialGradient(w * 0.5, h * 0.55, 2, w * 0.5, h * 0.55, 28);
+                rad.addColorStop(0.0, "rgba(96, 165, 250, 0.13)");
+                rad.addColorStop(0.55, "rgba(56, 189, 248, 0.04)");
+                rad.addColorStop(1.0, "rgba(56, 189, 248, 0.0)");
+                ctx.fillStyle = rad;
+                ctx.fillRect(0, 0, w, h);
+            }
 
             Behavior on opacity {
                 NumberAnimation { duration: 160 }
