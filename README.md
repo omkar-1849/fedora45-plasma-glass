@@ -4,15 +4,8 @@ A macOS / Liquid Glass-inspired **KDE Plasma 6 (Wayland)** desktop setup for **F
 
 ## Screenshots
 
-| Desktop Overview | Custom Right-Click Menu |
-| :---: | :---: |
-| ![Desktop Overview](screenshots/Screenshot_20261129_004619.png) | ![Desktop Right-Click Menu](screenshots/Screenshot_20261129_004537.png) |
-| *Dynamic Island, Apple Desktop Hero, Liquid Glass Dock, Kickoff & Reversal-dark icons* | *Translucent `org.applemenu` desktop context menu* |
-
-| Konsole (`AppleGlass`) & Darkly Window |
-| :---: |
-| ![Konsole AppleGlass](screenshots/Screenshot_20261129_004823.png) |
-| *`AppleGlass` Konsole profile with Darkly traffic-light buttons & squircle corners* |
+![Fedora 45 Plasma Liquid Glass Desktop](screenshots/Screenshot_20261206_004525.png)
+*Fedora 45 (KDE Plasma 6.8.4 Wayland) — Dynamic Island, `AppleGlass` Konsole with Fastfetch & Starship, translucent Kickoff launcher, Liquid Glass Dock, and `Reversal-dark` icons*
 
 ---
 
