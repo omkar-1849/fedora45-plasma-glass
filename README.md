@@ -32,8 +32,8 @@ Global animation speed is tuned via `AnimationDurationFactor=0.85` in [`config/k
 
 ### 3. Panels, Taskbar & Desktop Widgets
 - **Bottom Dock (`Panel 2`):** Floating translucent panel (`thickness=70`) with `org.kde.plasma.kickoff`, `org.kde.plasma.icontasks`, [`luisbocanegra.panel.colorizer`](local-share/plasma/plasmoids/luisbocanegra.panel.colorizer/) (`Liquid Glass` preset), [`com.liquidglass.dockfx`](local-share/plasma/plasmoids/com.liquidglass.dockfx/) (hover lift, elastic stretch & neighbor wave), network monitor, system tray, digital clock, and peek-at-desktop.
-- **Top Bar (`Panel 32`):** Floating capsule (`thickness=52`) hosting [`com.ifny75.dynamicisland`](local-share/plasma/plasmoids/com.ifny75.dynamicisland/) (clock, media, notifications, downloads, CPU/RAM).
-- **Desktop Widgets:** [`com.apple.desktophero`](local-share/plasma/plasmoids/com.apple.desktophero/) (Sonoma-style hero clock/greeting/stats) + [`com.jaxparrow07.macoswidgets.*`](local-share/plasma/plasmoids/) (`clock-square`, `clock-analog`, `music`, `weather`, `weatherpanel`, `calendar`, `timer`).
+- **Top Bar (`Panel 32`):** Floating capsule (`thickness=52`) hosting [`com.ifny75.dynamicisland`](local-share/plasma/plasmoids/com.ifny75.dynamicisland/) / [`com.nezeryxs.dynamicisland`](local-share/plasma/plasmoids/com.nezeryxs.dynamicisland/) (clock, media, notifications, downloads, CPU/RAM).
+- **Desktop Widgets & Effects:** [`com.apple.desktophero`](local-share/plasma/plasmoids/com.apple.desktophero/) (Sonoma-style hero clock/greeting/stats), [`luisbocanegra.audio.visualizer`](local-share/plasma/plasmoids/luisbocanegra.audio.visualizer/) (CAVA audio visualizer), [`luisbocanegra.desktop.wallpaper.effects`](local-share/plasma/plasmoids/luisbocanegra.desktop.wallpaper.effects/) (active blur & wallpaper effects), and [`com.jaxparrow07.macoswidgets.*`](local-share/plasma/plasmoids/) (`clock-square`, `clock-analog`, `music`, `weather`, `weatherpanel`, `calendar`, `timer`).
 
 ### 4. Right-Click Menu & File Manager
 - **Desktop Context Menu:** Configured with `org.applemenu` / `org.kde.contextmenu` in [`config/plasma-org.kde.plasma.desktop-appletsrc`](config/plasma-org.kde.plasma.desktop-appletsrc).
@@ -44,7 +44,7 @@ Global animation speed is tuned via `AnimationDurationFactor=0.85` in [`config/k
 - **Widget Style & Window Decorations:** `Darkly` (`darkly` RPM, borderless window frames, traffic-light buttons, `MenuOpacity=54` in [`config/darklyrc`](config/darklyrc)).
 - **Icons, Cursor & Fonts:** `Reversal-dark` icons, `Adwaita-Cursor` ([`local-share/icons/Adwaita-Cursor/`](local-share/icons/Adwaita-Cursor/)), `Adwaita Sans` UI font, `Noto Sans Mono` monospace font.
 - **GTK 3 & GTK 4:** Dark theme + custom CSS/colors/window decorations in [`config/gtk-3.0/`](config/gtk-3.0/) and [`config/gtk-4.0/`](config/gtk-4.0/).
-- **Konsole:** `AppleGlass` profile & colorscheme ([`config/konsolerc`](config/konsolerc), [`local-share/konsole/`](local-share/konsole/)).
+- **Konsole & Terminal:** `AppleGlass` profile & colorscheme ([`config/konsolerc`](config/konsolerc), [`local-share/konsole/`](local-share/konsole/)), Powerline pill [`starship.toml`](config/starship.toml), custom [`fastfetch`](config/fastfetch/config.jsonc), and `JetBrainsMono` font ([`local-share/fonts/`](local-share/fonts/)).
 - **Window Rules:** Server-side native titlebars for `antigravity` and `Chatgpt` ([`config/kwinrulesrc`](config/kwinrulesrc)).
 - **Wallpaper:** [`wallpapers/twilight-silk.jpg`](wallpapers/twilight-silk.jpg).
 
@@ -70,15 +70,17 @@ Global animation speed is tuned via `AnimationDurationFactor=0.85` in [`config/k
 | `config/panel-colorizer/` | `~/.config/panel-colorizer/` | `Liquid Glass` preset for Panel Colorizer |
 | `config/dolphinrc` | `~/.config/dolphinrc` | Dolphin icon sizes, copy/move menu, hidden menubar |
 | `config/konsolerc` | `~/.config/konsolerc` | Sets `AppleGlass.profile` as default Konsole profile |
+| `config/starship.toml`, `config/fastfetch/` | `~/.config/{starship.toml,fastfetch/}` | Powerline pill Starship prompt & Fedora Fastfetch config |
 | `config/gtk-3.0/`, `config/gtk-4.0/` | `~/.config/gtk-{3,4}.0/` | GTK dark mode, `gtk.css`, `colors.css`, `window_decorations.css` |
 | `config/fontconfig/`, `config/xsettingsd/` | `~/.config/{fontconfig,xsettingsd}/` | Font rendering (`hintslight`, `rgb`) and XSettings/GTK DPI & theme bridge |
 | `config/systemd/user/plasma-plasmashell.service.d/` | `~/.config/systemd/user/plasma-plasmashell.service.d/` | `QT_PLUGIN_PATH` drop-in (`plugins.conf`) so Plasma loads `org.applemenu.so` |
 | `local-share/kwin/effects/` | `~/.local/share/kwin/effects/` | Custom JS/QML KWin effects (`applepopups`, `dropclose`, `islandminimize`) |
 | `local-share/kwin/tabbox/` | `~/.local/share/kwin/tabbox/` | Custom QML task switchers (`ring3d`, `coverswitch`, `flipswitch`) |
 | `local-share/plasma/desktoptheme/pill-glass/` | `~/.local/share/plasma/desktoptheme/pill-glass/` | Custom `pill-glass` Plasma theme SVGs & colors |
-| `local-share/plasma/plasmoids/` | `~/.local/share/plasma/plasmoids/` | Dynamic Island, Desktop Hero, Liquid Glass Dock FX, Panel Colorizer, macOS widgets |
+| `local-share/plasma/plasmoids/` | `~/.local/share/plasma/plasmoids/` | Dynamic Island (v1 & v2), Desktop Hero, Dock FX, Panel Colorizer, Audio Visualizer, Wallpaper Effects, macOS widgets |
 | `local-share/kio/servicemenus/` | `~/.local/share/kio/servicemenus/` | Dolphin `open-in-terminal.desktop` service menu |
 | `local-share/konsole/` | `~/.local/share/konsole/` | `AppleGlass.profile` and `AppleGlass.colorscheme` |
+| `local-share/fonts/` | `~/.local/share/fonts/` | `JetBrainsMono` font family |
 | `local-share/icons/` | `~/.local/share/icons/` | `Adwaita-Cursor` theme & `antigravity-girl-cutout.png` |
 | `local-lib64/` | `~/.local/lib64/` | Compiled `org.applemenu.so` desktop right-click menu plugin |
 | `system-plugins/` | `/usr/lib64/qt6/plugins/kwin/effects/plugins/` | Prebuilt Fedora 45 x86_64 `.so` effects (`closegenie`, `threefinger`) |

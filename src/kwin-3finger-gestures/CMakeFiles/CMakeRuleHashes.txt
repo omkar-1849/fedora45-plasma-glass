@@ -1,3 +1,0 @@
-# Hashes of file build rules.
-caa505ebdc6cd535b02817c7558061ae CMakeFiles/kwin4_effect_threefinger_autogen
-341267b9b8c5773bd86ba42a7d00c22e kwin4_effect_threefinger_autogen/timestamp

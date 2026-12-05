@@ -1,6 +1,6 @@
 [Appearance]
 ColorScheme=AppleGlass
-Font=Adwaita Mono,11,-1,5,400,0,0,0,0,0
+Font=JetBrainsMono Nerd Font,11,-1,5,400,0,0,0,0,0
 LineSpacing=1
 
 [Cursor Options]

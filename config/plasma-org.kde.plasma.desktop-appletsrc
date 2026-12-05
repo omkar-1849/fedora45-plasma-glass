@@ -6,8 +6,8 @@ RightButton;NoModifier=org.kde.contextmenu
 
 [Containments][1]
 ItemGeometries-1024x768=
-ItemGeometries-1920x1080=Applet-43:1376,64,480,224,0;
-ItemGeometriesHorizontal=Applet-43:1376,64,480,224,0;
+ItemGeometries-1920x1080=Applet-48:32,32,64,64,0;Applet-43:1376,64,480,224,0;
+ItemGeometriesHorizontal=Applet-48:32,32,64,64,0;Applet-43:1376,64,480,224,0;
 activityId=c2c3fa4d-01b9-4918-9463-c43df842fd76
 formfactor=0
 immutability=1
@@ -20,15 +20,35 @@ wallpaperplugin=org.kde.image
 immutability=1
 plugin=com.apple.desktophero
 
+[Containments][1][Applets][48]
+immutability=1
+plugin=luisbocanegra.desktop.wallpaper.effects
+
+[Containments][1][Applets][48][Configuration]
+popupHeight=400
+popupWidth=560
+
+[Containments][1][Applets][48][Configuration][General]
+BlurMode=1
+BlurRadius=46
+GrainMode=4
+PixelateMode=4
+brightness=-0.08
+colorEffectsMode=1
+contrast=0.04
+hideWidget=true
+isEnabled=true
+saturation=0.08
+
 [Containments][1][ConfigDialog]
 DialogHeight=630
 DialogWidth=810
 
 [Containments][1][General]
-changedPositions={"desktop:/brave-browser.desktop":["1920x1080","5","1"]}
+changedPositions={"desktop:/CDP":["1920x1080","7","1"]}
 iconSize=3
 lastResolution=1920x1080
-positions={"1920x1080":["6","17","desktop:/tlauncher.txt","4","3","desktop:/systemsettings.desktop","2","1","desktop:/org.kde.discover.desktop","3","1","desktop:/org.kde.spectacle.desktop","4","1","desktop:/minecraft_server","0","2","desktop:/antigravity.desktop","3","0","desktop:/brave-browser.desktop","5","1","desktop:/com.microsoft.VSCode.desktop","2","0","desktop:/org.kde.konsole.desktop","1","1","desktop:/google-chrome.desktop","1","0","desktop:/org.kde.dolphin.desktop","0","1","desktop:/chatgpt.desktop","4","0"]}
+positions={"1920x1080":["8","17","desktop:/chatgpt.desktop","4","0","desktop:/brave-browser.desktop","5","1","desktop:/tlauncher.txt","4","3","desktop:/systemsettings.desktop","2","1","desktop:/antigravity.desktop","3","0","desktop:/org.kde.dolphin.desktop","0","1","desktop:/org.kde.spectacle.desktop","4","1","desktop:/org.kde.konsole.desktop","1","1","desktop:/minecraft_server","0","2","desktop:/ppa","2","6","desktop:/CDP","7","1","desktop:/com.microsoft.VSCode.desktop","2","0","desktop:/org.kde.discover.desktop","3","1","desktop:/google-chrome.desktop","1","0"]}
 sortMode=-1
 textLines=1
 
@@ -136,7 +156,7 @@ isEnabled=true
 islandSeparatorWidget=org.kde.plasma.panelspacer
 islandsEnabled=true
 lastPreset=__HOME__/.config/panel-colorizer/presets/Liquid Glass
-panelWidgets=[{"id":3,"name":"org.kde.plasma.kickoff","title":"Application Launcher","icon":"shell-focus-app-grid-symbolic","inTray":false},{"id":34,"name":"org.kde.plasma.panelspacer","title":"Panel Spacer","icon":"distribute-horizontal-x","inTray":false},{"id":5,"name":"org.kde.plasma.icontasks","title":"Icons-Only Task Manager","icon":"preferences-system-windows","inTray":false},{"id":35,"name":"org.kde.plasma.panelspacer","title":"Panel Spacer","icon":"distribute-horizontal-x","inTray":false},{"id":45,"name":"org.kde.plasma.systemmonitor.net","title":"Network Speed","icon":"network-workgroup","inTray":false},{"id":7,"name":"org.kde.plasma.systemtray","title":"System Tray","icon":"preferences-desktop-notification","inTray":false},{"id":36,"name":"org.kde.plasma.panelspacer","title":"Panel Spacer","icon":"distribute-horizontal-x","inTray":false},{"id":23,"name":"org.kde.plasma.digitalclock","title":"Digital Clock","icon":"preferences-system-time","inTray":false},{"id":24,"name":"org.kde.plasma.showdesktop","title":"Stop Peeking at Desktop","icon":"user-desktop-symbolic","inTray":false},{"id":46,"name":"luisbocanegra.panel.colorizer","title":"Panel colorizer","icon":"desktop","inTray":false},{"id":47,"name":"com.liquidglass.dockfx","title":"Liquid Glass Dock FX","icon":"preferences-desktop-effects","inTray":false},{"id":-1,"name":"org.kde.plasma.volume","title":"Audio Volume","icon":"audio-volume-medium-symbolic","inTray":true},{"id":-1,"name":"org.kde.plasma.bluetooth","title":"Bluetooth","icon":"network-bluetooth-activated-symbolic","inTray":true},{"id":-1,"name":"plasmashell_microphone","title":"Microphone","icon":"microphone-sensitivity-muted-symbolic","inTray":true},{"id":-1,"name":"org.kde.plasma.networkmanagement","title":"Networks","icon":"network-wireless-80-symbolic","inTray":true},{"id":-1,"name":"org.kde.plasma.systemtray.expand","title":"Show hidden icons","icon":"arrow-down","inTray":true}]
+panelWidgets=[{"id":3,"name":"org.kde.plasma.kickoff","title":"Application Launcher","icon":"shell-focus-app-grid-symbolic","inTray":false},{"id":34,"name":"org.kde.plasma.panelspacer","title":"Panel Spacer","icon":"distribute-horizontal-x","inTray":false},{"id":5,"name":"org.kde.plasma.icontasks","title":"Icons-Only Task Manager","icon":"preferences-system-windows","inTray":false},{"id":35,"name":"org.kde.plasma.panelspacer","title":"Panel Spacer","icon":"distribute-horizontal-x","inTray":false},{"id":45,"name":"org.kde.plasma.systemmonitor.net","title":"Network Speed","icon":"network-workgroup","inTray":false},{"id":7,"name":"org.kde.plasma.systemtray","title":"System Tray","icon":"preferences-desktop-notification","inTray":false},{"id":36,"name":"org.kde.plasma.panelspacer","title":"Panel Spacer","icon":"distribute-horizontal-x","inTray":false},{"id":23,"name":"org.kde.plasma.digitalclock","title":"Digital Clock","icon":"preferences-system-time","inTray":false},{"id":24,"name":"org.kde.plasma.showdesktop","title":"Peek at Desktop","icon":"user-desktop-symbolic","inTray":false},{"id":46,"name":"luisbocanegra.panel.colorizer","title":"Panel colorizer","icon":"desktop","inTray":false},{"id":47,"name":"com.liquidglass.dockfx","title":"Liquid Glass Dock FX","icon":"preferences-desktop-effects","inTray":false},{"id":-1,"name":"chrome_status_icon_1@ChatGPT","title":"ChatGPT","icon":"","inTray":true},{"id":-1,"name":"org.kde.plasma.volume","title":"Audio Volume","icon":"audio-volume-high-symbolic","inTray":true},{"id":-1,"name":"org.kde.plasma.bluetooth","title":"Bluetooth","icon":"network-bluetooth-activated-symbolic","inTray":true},{"id":-1,"name":"plasmashell_microphone","title":"Microphone","icon":"microphone-sensitivity-low-symbolic","inTray":true},{"id":-1,"name":"org.kde.plasma.networkmanagement","title":"Networks","icon":"network-wireless-80-symbolic","inTray":true},{"id":-1,"name":"org.kde.plasma.battery","title":"Power & Battery","icon":"battery-full-symbolic","inTray":true},{"id":-1,"name":"org.kde.plasma.systemtray.expand","title":"Show hidden icons","icon":"arrow-down","inTray":true}]
 
 [Containments][2][Applets][47]
 immutability=1
@@ -260,4 +280,4 @@ wallpaperplugin=org.kde.image
 
 [ScreenMapping]
 itemsOnDisabledScreens=
-screenMapping=desktop:/antigravity.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/org.kde.discover.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/google-chrome.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/org.kde.konsole.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/minecraft_server,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/brave-browser.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/tlauncher.txt,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/org.kde.dolphin.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/systemsettings.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/chatgpt.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/org.kde.spectacle.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/com.microsoft.VSCode.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76
+screenMapping=desktop:/systemsettings.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/ppa,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/brave-browser.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/org.kde.konsole.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/google-chrome.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/com.microsoft.VSCode.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/org.kde.spectacle.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/org.kde.dolphin.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/tlauncher.txt,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/antigravity.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/minecraft_server,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/CDP,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/chatgpt.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76,desktop:/org.kde.discover.desktop,0,c2c3fa4d-01b9-4918-9463-c43df842fd76

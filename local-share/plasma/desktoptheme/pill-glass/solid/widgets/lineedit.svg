@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="100" viewBox="0 0 520 100">
+  <defs>
+    <linearGradient id="glassSheen" x1="0" y1="0" x2="0" y2="7" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.00"/>
+    </linearGradient>
+    <linearGradient id="focusSheen" x1="0" y1="0" x2="0" y2="7" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.00"/>
+    </linearGradient>
+  </defs>
+
+  <!-- base (solid fallback: deep obsidian slate #181c28@0.86) -->
+  <g id="base-topleft">
+    <rect x="0" y="0" width="11" height="11" fill="#000000" fill-opacity="0"/>
+    <path d="M 0,11 A 11,11 0 0,1 11,0 L 11,11 Z" fill="#181c28" fill-opacity="0.86"/>
+    <path d="M 0.753,7 A 11,11 0 0,1 11,0 L 11,7 Z" fill="url(#glassSheen)"/>
+    <path d="M 0,11 A 11,11 0 0,1 11,0 L 11,1 A 10,10 0 0,0 1,11 Z" fill="#ffffff" fill-opacity="0.16"/>
+  </g>
+  <g id="base-top">
+    <rect x="11" y="0" width="138" height="11" fill="#181c28" fill-opacity="0.86" shape-rendering="crispEdges"/>
+    <rect x="11" y="0" width="138" height="7" fill="url(#glassSheen)" shape-rendering="crispEdges"/>
+    <rect x="11" y="0" width="138" height="1" fill="#ffffff" fill-opacity="0.16" shape-rendering="crispEdges"/>
+  </g>
+  <g id="base-topright">
+    <rect x="149" y="0" width="11" height="11" fill="#000000" fill-opacity="0"/>
+    <path d="M 149,0 A 11,11 0 0,1 160,11 L 149,11 Z" fill="#181c28" fill-opacity="0.86"/>
+    <path d="M 149,0 A 11,11 0 0,1 159.247,7 L 149,7 Z" fill="url(#glassSheen)"/>
+    <path d="M 149,0 A 11,11 0 0,1 160,11 L 159,11 A 10,10 0 0,0 149,1 Z" fill="#ffffff" fill-opacity="0.16"/>
+  </g>
+  <g id="base-left">
+    <rect x="0" y="11" width="11" height="58" fill="#181c28" fill-opacity="0.86" shape-rendering="crispEdges"/>
+    <rect x="0" y="11" width="1" height="58" fill="#ffffff" fill-opacity="0.16" shape-rendering="crispEdges"/>
+  </g>
+  <rect id="base-center" x="11" y="11" width="138" height="58" fill="#181c28" fill-opacity="0.86" shape-rendering="crispEdges"/>
+  <g id="base-right">
+    <rect x="149" y="11" width="11" height="58" fill="#181c28" fill-opacity="0.86" shape-rendering="crispEdges"/>
+    <rect x="159" y="11" width="1" height="58" fill="#ffffff" fill-opacity="0.16" shape-rendering="crispEdges"/>
+  </g>
+  <g id="base-bottomleft">
+    <rect x="0" y="69" width="11" height="11" fill="#000000" fill-opacity="0"/>
+    <path d="M 11,80 A 11,11 0 0,1 0,69 L 11,69 Z" fill="#181c28" fill-opacity="0.86"/>
+    <path d="M 11,80 A 11,11 0 0,1 0,69 L 1,69 A 10,10 0 0,0 11,79 Z" fill="#ffffff" fill-opacity="0.16"/>
+  </g>
+  <g id="base-bottom">
+    <rect x="11" y="69" width="138" height="11" fill="#181c28" fill-opacity="0.86" shape-rendering="crispEdges"/>
+    <rect x="11" y="79" width="138" height="1" fill="#ffffff" fill-opacity="0.16" shape-rendering="crispEdges"/>
+  </g>
+  <g id="base-bottomright">
+    <rect x="149" y="69" width="11" height="11" fill="#000000" fill-opacity="0"/>
+    <path d="M 160,69 A 11,11 0 0,1 149,80 L 149,69 Z" fill="#181c28" fill-opacity="0.86"/>
+    <path d="M 160,69 A 11,11 0 0,1 149,80 L 149,79 A 10,10 0 0,0 159,69 Z" fill="#ffffff" fill-opacity="0.16"/>
+  </g>
+
+  <rect id="base-hint-top-margin" x="78" y="0" width="4" height="6" fill="#000000" fill-opacity="0"/>
+  <rect id="base-hint-bottom-margin" x="78" y="74" width="4" height="6" fill="#000000" fill-opacity="0"/>
+  <rect id="base-hint-left-margin" x="0" y="38" width="9" height="4" fill="#000000" fill-opacity="0"/>
+  <rect id="base-hint-right-margin" x="151" y="38" width="9" height="4" fill="#000000" fill-opacity="0"/>
+
+  <!-- hover -->
+  <g id="hover-topleft">
+    <rect x="180" y="0" width="11" height="11" fill="#000000" fill-opacity="0"/>
+    <path d="M 180,11 A 11,11 0 0,1 191,0 L 191,11 Z" fill="#eef4ff" fill-opacity="0.06"/>
+    <path d="M 180,11 A 11,11 0 0,1 191,0 L 191,1 A 10,10 0 0,0 181,11 Z" fill="#ffffff" fill-opacity="0.14"/>
+  </g>
+  <g id="hover-top">
+    <rect x="191" y="0" width="138" height="11" fill="#eef4ff" fill-opacity="0.06" shape-rendering="crispEdges"/>
+    <rect x="191" y="0" width="138" height="1" fill="#ffffff" fill-opacity="0.14" shape-rendering="crispEdges"/>
+  </g>
+  <g id="hover-topright">
+    <rect x="329" y="0" width="11" height="11" fill="#000000" fill-opacity="0"/>
+    <path d="M 329,0 A 11,11 0 0,1 340,11 L 329,11 Z" fill="#eef4ff" fill-opacity="0.06"/>
+    <path d="M 329,0 A 11,11 0 0,1 340,11 L 339,11 A 10,10 0 0,0 329,1 Z" fill="#ffffff" fill-opacity="0.14"/>
+  </g>
+  <g id="hover-left">
+    <rect x="180" y="11" width="11" height="58" fill="#eef4ff" fill-opacity="0.06" shape-rendering="crispEdges"/>
+    <rect x="180" y="11" width="1" height="58" fill="#ffffff" fill-opacity="0.14" shape-rendering="crispEdges"/>
+  </g>
+  <rect id="hover-center" x="191" y="11" width="138" height="58" fill="#eef4ff" fill-opacity="0.06" shape-rendering="crispEdges"/>
+  <g id="hover-right">
+    <rect x="329" y="11" width="11" height="58" fill="#eef4ff" fill-opacity="0.06" shape-rendering="crispEdges"/>
+    <rect x="339" y="11" width="1" height="58" fill="#ffffff" fill-opacity="0.14" shape-rendering="crispEdges"/>
+  </g>
+  <g id="hover-bottomleft">
+    <rect x="180" y="69" width="11" height="11" fill="#000000" fill-opacity="0"/>
+    <path d="M 191,80 A 11,11 0 0,1 180,69 L 191,69 Z" fill="#eef4ff" fill-opacity="0.06"/>
+    <path d="M 191,80 A 11,11 0 0,1 180,69 L 181,69 A 10,10 0 0,0 191,79 Z" fill="#ffffff" fill-opacity="0.14"/>
+  </g>
+  <g id="hover-bottom">
+    <rect x="191" y="69" width="138" height="11" fill="#eef4ff" fill-opacity="0.06" shape-rendering="crispEdges"/>
+    <rect x="191" y="79" width="138" height="1" fill="#ffffff" fill-opacity="0.14" shape-rendering="crispEdges"/>
+  </g>
+  <g id="hover-bottomright">
+    <rect x="329" y="69" width="11" height="11" fill="#000000" fill-opacity="0"/>
+    <path d="M 340,69 A 11,11 0 0,1 329,80 L 329,69 Z" fill="#eef4ff" fill-opacity="0.06"/>
+    <path d="M 340,69 A 11,11 0 0,1 329,80 L 329,79 A 10,10 0 0,0 339,69 Z" fill="#ffffff" fill-opacity="0.14"/>
+  </g>
+
+  <rect id="hover-hint-top-margin" x="258" y="0" width="4" height="0.001" fill="#000000" fill-opacity="0"/>
+  <rect id="hover-hint-bottom-margin" x="258" y="79.999" width="4" height="0.001" fill="#000000" fill-opacity="0"/>
+  <rect id="hover-hint-left-margin" x="180" y="38" width="0.001" height="4" fill="#000000" fill-opacity="0"/>
+  <rect id="hover-hint-right-margin" x="339.999" y="38" width="0.001" height="4" fill="#000000" fill-opacity="0"/>
+
+  <!-- focus -->
+  <g id="focus-topleft">
+    <rect x="360" y="0" width="11" height="11" fill="#000000" fill-opacity="0"/>
+    <path d="M 360,11 A 11,11 0 0,1 371,0 L 371,11 Z" fill="#dce8ff" fill-opacity="0.06"/>
+    <path d="M 360.753,7 A 11,11 0 0,1 371,0 L 371,7 Z" fill="url(#focusSheen)"/>
+    <path d="M 360,11 A 11,11 0 0,1 371,0 L 371,1.5 A 9.5,9.5 0 0,0 361.5,11 Z" fill="#9bc4ff" fill-opacity="0.50"/>
+  </g>
+  <g id="focus-top">
+    <rect x="371" y="0" width="138" height="11" fill="#dce8ff" fill-opacity="0.06" shape-rendering="crispEdges"/>
+    <rect x="371" y="0" width="138" height="7" fill="url(#focusSheen)" shape-rendering="crispEdges"/>
+    <rect x="371" y="0" width="138" height="1.5" fill="#9bc4ff" fill-opacity="0.50" shape-rendering="crispEdges"/>
+  </g>
+  <g id="focus-topright">
+    <rect x="509" y="0" width="11" height="11" fill="#000000" fill-opacity="0"/>
+    <path d="M 509,0 A 11,11 0 0,1 520,11 L 509,11 Z" fill="#dce8ff" fill-opacity="0.06"/>
+    <path d="M 509,0 A 11,11 0 0,1 519.247,7 L 509,7 Z" fill="url(#focusSheen)"/>
+    <path d="M 509,0 A 11,11 0 0,1 520,11 L 518.5,11 A 9.5,9.5 0 0,0 509,1.5 Z" fill="#9bc4ff" fill-opacity="0.50"/>
+  </g>
+  <g id="focus-left">
+    <rect x="360" y="11" width="11" height="58" fill="#dce8ff" fill-opacity="0.06" shape-rendering="crispEdges"/>
+    <rect x="360" y="11" width="1.5" height="58" fill="#9bc4ff" fill-opacity="0.50" shape-rendering="crispEdges"/>
+  </g>
+  <rect id="focus-center" x="371" y="11" width="138" height="58" fill="#dce8ff" fill-opacity="0.06" shape-rendering="crispEdges"/>
+  <g id="focus-right">
+    <rect x="509" y="11" width="11" height="58" fill="#dce8ff" fill-opacity="0.06" shape-rendering="crispEdges"/>
+    <rect x="518.5" y="11" width="1.5" height="58" fill="#9bc4ff" fill-opacity="0.50" shape-rendering="crispEdges"/>
+  </g>
+  <g id="focus-bottomleft">
+    <rect x="360" y="69" width="11" height="11" fill="#000000" fill-opacity="0"/>
+    <path d="M 371,80 A 11,11 0 0,1 360,69 L 371,69 Z" fill="#dce8ff" fill-opacity="0.06"/>
+    <path d="M 371,80 A 11,11 0 0,1 360,69 L 361.5,69 A 9.5,9.5 0 0,0 371,78.5 Z" fill="#9bc4ff" fill-opacity="0.50"/>
+  </g>
+  <g id="focus-bottom">
+    <rect x="371" y="69" width="138" height="11" fill="#dce8ff" fill-opacity="0.06" shape-rendering="crispEdges"/>
+    <rect x="371" y="78.5" width="138" height="1.5" fill="#9bc4ff" fill-opacity="0.50" shape-rendering="crispEdges"/>
+  </g>
+  <g id="focus-bottomright">
+    <rect x="509" y="69" width="11" height="11" fill="#000000" fill-opacity="0"/>
+    <path d="M 520,69 A 11,11 0 0,1 509,80 L 509,69 Z" fill="#dce8ff" fill-opacity="0.06"/>
+    <path d="M 520,69 A 11,11 0 0,1 509,80 L 509,78.5 A 9.5,9.5 0 0,0 518.5,69 Z" fill="#9bc4ff" fill-opacity="0.50"/>
+  </g>
+
+  <rect id="focus-hint-top-margin" x="438" y="0" width="4" height="0.001" fill="#000000" fill-opacity="0"/>
+  <rect id="focus-hint-bottom-margin" x="438" y="79.999" width="4" height="0.001" fill="#000000" fill-opacity="0"/>
+  <rect id="focus-hint-left-margin" x="360" y="38" width="0.001" height="4" fill="#000000" fill-opacity="0"/>
+  <rect id="focus-hint-right-margin" x="519.999" y="38" width="0.001" height="4" fill="#000000" fill-opacity="0"/>
+
+  <rect id="hint-stretch-borders" x="0" y="90" width="4" height="4" fill="#000000" fill-opacity="0"/>
+  <rect id="hint-focus-over-base" x="8" y="90" width="4" height="4" fill="#000000" fill-opacity="0"/>
+</svg>

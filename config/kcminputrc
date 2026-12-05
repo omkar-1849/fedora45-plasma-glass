@@ -4,4 +4,5 @@ NaturalScroll=true
 ScrollFactor=0.5
 
 [Mouse]
-cursorTheme=Adwaita-Cursor
+cursorSize=24
+cursorTheme=WhiteSur-cursors

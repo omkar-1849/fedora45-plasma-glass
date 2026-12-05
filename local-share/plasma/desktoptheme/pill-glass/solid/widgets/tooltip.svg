@@ -1,84 +1,102 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="504" height="108" viewBox="0 0 504 108">
   <defs>
-    <linearGradient id="tipBody" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#19253c" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#0b111e" stop-opacity="0.94"/>
+    <linearGradient id="topGloss" x1="0" y1="12" x2="0" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="40%" stop-color="#e2e8f0" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.00"/>
     </linearGradient>
+    <linearGradient id="botGloss" x1="0" y1="72" x2="0" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.00"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="leftGloss" x1="12" y1="0" x2="18" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.00"/>
+    </linearGradient>
+    <linearGradient id="rightGloss" x1="234" y1="0" x2="240" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.00"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.07"/>
+    </linearGradient>
+
     <linearGradient id="shTop" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#020510" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>
     </linearGradient>
     <linearGradient id="shBot" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#020510" stop-opacity="0.42"/>
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.44"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="shLeft" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#020510" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>
     </linearGradient>
     <linearGradient id="shRight" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#020510" stop-opacity="0.28"/>
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="shTL" cx="26" cy="26" r="26" gradientUnits="userSpaceOnUse">
       <stop offset="0.538" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="0.539" stop-color="#020510" stop-opacity="0.28"/>
+      <stop offset="0.539" stop-color="#000000" stop-opacity="0.28"/>
       <stop offset="1.0" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="shTR" cx="226" cy="26" r="26" gradientUnits="userSpaceOnUse">
       <stop offset="0.538" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="0.539" stop-color="#020510" stop-opacity="0.28"/>
+      <stop offset="0.539" stop-color="#000000" stop-opacity="0.28"/>
       <stop offset="1.0" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="shBL" cx="26" cy="66" r="26" gradientUnits="userSpaceOnUse">
       <stop offset="0.538" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="0.539" stop-color="#020510" stop-opacity="0.42"/>
+      <stop offset="0.539" stop-color="#000000" stop-opacity="0.44"/>
       <stop offset="1.0" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="shBR" cx="226" cy="66" r="26" gradientUnits="userSpaceOnUse">
       <stop offset="0.538" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="0.539" stop-color="#020510" stop-opacity="0.42"/>
+      <stop offset="0.539" stop-color="#000000" stop-opacity="0.44"/>
       <stop offset="1.0" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
   <g id="topleft">
     <rect x="12" y="12" width="14" height="14" fill="#000000" fill-opacity="0"/>
-    <path d="M 12,26 A 14,14 0 0,1 26,12 L 26,26 Z" fill="#17233a" fill-opacity="0.92"/>
-    <path d="M 12,26 A 14,14 0 0,1 26,12 L 26,13.2 A 12.8,12.8 0 0,0 13.2,26 Z" fill="#ffffff" fill-opacity="0.34"/>
+    <path d="M 12,26 A 14,14 0 0,1 26,12 L 26,26 Z" fill="#0b0e16" fill-opacity="0.93"/>
+    <path d="M 13.351,20 A 14,14 0 0,1 26,12 L 26,20 Z" fill="url(#topGloss)"/>
+    <path d="M 12,26 A 14,14 0 0,1 18,14.511 L 18,26 Z" fill="url(#leftGloss)"/>
   </g>
   <g id="top">
-    <rect x="26" y="12" width="200" height="14" fill="#17233a" fill-opacity="0.92" shape-rendering="crispEdges"/>
-    <rect x="26" y="12" width="200" height="1.2" fill="#ffffff" fill-opacity="0.34" shape-rendering="crispEdges"/>
+    <rect x="26" y="12" width="200" height="14" fill="#0b0e16" fill-opacity="0.93" shape-rendering="crispEdges"/>
+    <rect x="26" y="12" width="200" height="8" fill="url(#topGloss)" shape-rendering="crispEdges"/>
   </g>
   <g id="topright">
     <rect x="226" y="12" width="14" height="14" fill="#000000" fill-opacity="0"/>
-    <path d="M 226,12 A 14,14 0 0,1 240,26 L 226,26 Z" fill="#17233a" fill-opacity="0.92"/>
-    <path d="M 226,12 A 14,14 0 0,1 240,26 L 238.8,26 A 12.8,12.8 0 0,0 226,13.2 Z" fill="#ffffff" fill-opacity="0.34"/>
+    <path d="M 226,12 A 14,14 0 0,1 240,26 L 226,26 Z" fill="#0b0e16" fill-opacity="0.93"/>
+    <path d="M 226,12 A 14,14 0 0,1 238.649,20 L 226,20 Z" fill="url(#topGloss)"/>
+    <path d="M 234,14.511 A 14,14 0 0,1 240,26 L 234,26 Z" fill="url(#rightGloss)"/>
   </g>
   <g id="left">
-    <rect x="12" y="26" width="14" height="40" fill="#121b2e" fill-opacity="0.92" shape-rendering="crispEdges"/>
-    <rect x="12" y="26" width="1" height="40" fill="#ffffff" fill-opacity="0.18" shape-rendering="crispEdges"/>
+    <rect x="12" y="26" width="14" height="40" fill="#0b0e16" fill-opacity="0.93" shape-rendering="crispEdges"/>
+    <rect x="12" y="26" width="6" height="40" fill="url(#leftGloss)" shape-rendering="crispEdges"/>
   </g>
-  <rect id="center" x="26" y="26" width="200" height="40" fill="url(#tipBody)" shape-rendering="crispEdges"/>
+  <rect id="center" x="26" y="26" width="200" height="40" fill="#0b0e16" fill-opacity="0.93" shape-rendering="crispEdges"/>
   <g id="right">
-    <rect x="226" y="26" width="14" height="40" fill="#121b2e" fill-opacity="0.92" shape-rendering="crispEdges"/>
-    <rect x="239" y="26" width="1" height="40" fill="#ffffff" fill-opacity="0.18" shape-rendering="crispEdges"/>
+    <rect x="226" y="26" width="14" height="40" fill="#0b0e16" fill-opacity="0.93" shape-rendering="crispEdges"/>
+    <rect x="234" y="26" width="6" height="40" fill="url(#rightGloss)" shape-rendering="crispEdges"/>
   </g>
   <g id="bottomleft">
     <rect x="12" y="66" width="14" height="14" fill="#000000" fill-opacity="0"/>
-    <path d="M 26,80 A 14,14 0 0,1 12,66 L 26,66 Z" fill="#0b111e" fill-opacity="0.94"/>
-    <path d="M 26,80 A 14,14 0 0,1 12,66 L 13,66 A 13,13 0 0,0 26,79 Z" fill="#ffffff" fill-opacity="0.16"/>
+    <path d="M 26,80 A 14,14 0 0,1 12,66 L 26,66 Z" fill="#0b0e16" fill-opacity="0.93"/>
+    <path d="M 26,80 A 14,14 0 0,1 13.351,72 L 26,72 Z" fill="url(#botGloss)"/>
+    <path d="M 18,77.489 A 14,14 0 0,1 12,66 L 18,66 Z" fill="url(#leftGloss)"/>
   </g>
   <g id="bottom">
-    <rect x="26" y="66" width="200" height="14" fill="#0b111e" fill-opacity="0.94" shape-rendering="crispEdges"/>
-    <rect x="26" y="79" width="200" height="1" fill="#ffffff" fill-opacity="0.16" shape-rendering="crispEdges"/>
+    <rect x="26" y="66" width="200" height="14" fill="#0b0e16" fill-opacity="0.93" shape-rendering="crispEdges"/>
+    <rect x="26" y="72" width="200" height="8" fill="url(#botGloss)" shape-rendering="crispEdges"/>
   </g>
   <g id="bottomright">
     <rect x="226" y="66" width="14" height="14" fill="#000000" fill-opacity="0"/>
-    <path d="M 240,66 A 14,14 0 0,1 226,80 L 226,66 Z" fill="#0b111e" fill-opacity="0.94"/>
-    <path d="M 240,66 A 14,14 0 0,1 226,80 L 226,79 A 13,13 0 0,0 239,66 Z" fill="#ffffff" fill-opacity="0.16"/>
+    <path d="M 240,66 A 14,14 0 0,1 226,80 L 226,66 Z" fill="#0b0e16" fill-opacity="0.93"/>
+    <path d="M 238.649,72 A 14,14 0 0,1 226,80 L 226,72 Z" fill="url(#botGloss)"/>
+    <path d="M 240,66 A 14,14 0 0,1 234,77.489 L 234,66 Z" fill="url(#rightGloss)"/>
   </g>
 
   <g id="mask-topleft">

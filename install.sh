@@ -21,13 +21,13 @@ done
 
 echo "==> Backing up existing configs to $BACKUP_DIR"
 mkdir -p "$BACKUP_DIR/config" "$BACKUP_DIR/local-share"
-for item in breezerc darklyrc dolphinrc kcminputrc kdeglobals kglobalshortcutsrc konsolerc krunnerrc kscreenlockerrc ksplashrc kwinrc kwinrulesrc plasmarc plasmashellrc plasma-org.kde.plasma.desktop-appletsrc fontconfig gtk-3.0 gtk-4.0 panel-colorizer systemd/user/plasma-plasmashell.service.d xsettingsd; do
+for item in breezerc darklyrc dolphinrc kcminputrc kdeglobals kglobalshortcutsrc konsolerc krunnerrc kscreenlockerrc ksplashrc kwinrc kwinrulesrc plasmarc plasmashellrc plasma-org.kde.plasma.desktop-appletsrc starship.toml fastfetch fontconfig gtk-3.0 gtk-4.0 panel-colorizer systemd/user/plasma-plasmashell.service.d xsettingsd; do
   if [ -e "$HOME/.config/$item" ]; then
     mkdir -p "$BACKUP_DIR/config/$(dirname "$item")"
     cp -a "$HOME/.config/$item" "$BACKUP_DIR/config/$(dirname "$item")/"
   fi
 done
-for item in icons/Adwaita-Cursor kio/servicemenus/open-in-terminal.desktop konsole kwin/effects kwin/tabbox plasma/desktoptheme/pill-glass plasma/plasmoids; do
+for item in fonts icons/Adwaita-Cursor kio/servicemenus/open-in-terminal.desktop konsole kwin/effects kwin/tabbox plasma/desktoptheme/pill-glass plasma/plasmoids; do
   if [ -e "$HOME/.local/share/$item" ]; then
     mkdir -p "$BACKUP_DIR/local-share/$(dirname "$item")"
     cp -a "$HOME/.local/share/$item" "$BACKUP_DIR/local-share/$(dirname "$item")/"
@@ -52,6 +52,9 @@ echo "==> Installing ~/.local/share assets"
 mkdir -p "$HOME/.local/share" "$HOME/.icons"
 cp -a "$REPO_DIR/local-share/"* "$HOME/.local/share/"
 ln -sfn "$HOME/.local/share/icons/Adwaita-Cursor" "$HOME/.icons/Adwaita-Cursor"
+if command -v fc-cache >/dev/null 2>&1; then
+  fc-cache -f "$HOME/.local/share/fonts" || true
+fi
 
 echo "==> Installing ~/.local/lib64 plugins (org.applemenu.so)"
 mkdir -p "$HOME/.local/lib64"

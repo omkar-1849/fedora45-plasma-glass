@@ -1,3 +1,11 @@
 [General]
 FreeFloating=true
 RetainPriorSearch=false
+
+[Plugins]
+helprunnerEnabled=false
+krunner_charrunnerEnabled=false
+krunner_dictionaryEnabled=false
+krunner_pimcontactsEnabled=false
+krunner_spellcheckEnabled=false
+krunner_webshortcutsEnabled=false

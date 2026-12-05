@@ -1,212 +1,207 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="556" height="128" viewBox="0 0 556 128">
+<svg xmlns="http://www.w3.org/2000/svg" width="544" height="120" viewBox="0 0 544 120">
   <defs>
-    <!-- Deep smoked obsidian-sapphire crystal body matching Tahoe menu -->
-    <linearGradient id="glassBody" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#111520" stop-opacity="0.60"/>
-      <stop offset="48%" stop-color="#0b0e16" stop-opacity="0.52"/>
-      <stop offset="100%" stop-color="#07090f" stop-opacity="0.62"/>
-    </linearGradient>
-
-    <!-- Soft feathered top curved meniscus gloss (borderless optical sheen) -->
-    <linearGradient id="glassTopFeather" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
-      <stop offset="28%" stop-color="#e0f2fe" stop-opacity="0.06"/>
+    <!-- Continuous borderless optical feathers in userSpaceOnUse across corners & edges (pill 8..260 x 8..86, R=26) -->
+    <linearGradient id="topGloss" x1="0" y1="8" x2="0" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.15"/>
+      <stop offset="38%" stop-color="#e0f2fe" stop-opacity="0.045"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0.00"/>
     </linearGradient>
-
-    <!-- Subtle internal bottom bounce -->
-    <linearGradient id="glassBotFeather" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="botGloss" x1="0" y1="78" x2="0" y2="86" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.00"/>
-      <stop offset="65%" stop-color="#bfdbfe" stop-opacity="0.03"/>
+      <stop offset="65%" stop-color="#bfdbfe" stop-opacity="0.025"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.065"/>
+    </linearGradient>
+    <linearGradient id="leftGloss" x1="8" y1="0" x2="16" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="40%" stop-color="#dbeafe" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.00"/>
+    </linearGradient>
+    <linearGradient id="rightGloss" x1="252" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.00"/>
+      <stop offset="60%" stop-color="#dbeafe" stop-opacity="0.02"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08"/>
     </linearGradient>
 
-    <!-- Inward feathered side lens sheen -->
-    <linearGradient id="rimLeft" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
-      <stop offset="22%" stop-color="#dbeafe" stop-opacity="0.025"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.00"/>
-    </linearGradient>
-    <linearGradient id="rimRight" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.00"/>
-      <stop offset="78%" stop-color="#dbeafe" stop-opacity="0.025"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.10"/>
-    </linearGradient>
-
-    <!-- Corner soft radial specular catchlights (no hard border stroke) -->
-    <radialGradient id="cornerGlossTL" cx="38" cy="38" r="26" gradientUnits="userSpaceOnUse">
-      <stop offset="0.72" stop-color="#ffffff" stop-opacity="0.00"/>
-      <stop offset="0.93" stop-color="#e0f2fe" stop-opacity="0.06"/>
-      <stop offset="1.0" stop-color="#ffffff" stop-opacity="0.17"/>
-    </radialGradient>
-    <radialGradient id="cornerGlossTR" cx="238" cy="38" r="26" gradientUnits="userSpaceOnUse">
-      <stop offset="0.72" stop-color="#ffffff" stop-opacity="0.00"/>
-      <stop offset="0.93" stop-color="#e0f2fe" stop-opacity="0.06"/>
-      <stop offset="1.0" stop-color="#ffffff" stop-opacity="0.17"/>
-    </radialGradient>
-    <radialGradient id="cornerGlossBL" cx="38" cy="64" r="26" gradientUnits="userSpaceOnUse">
-      <stop offset="0.75" stop-color="#ffffff" stop-opacity="0.00"/>
-      <stop offset="0.94" stop-color="#bfdbfe" stop-opacity="0.03"/>
-      <stop offset="1.0" stop-color="#ffffff" stop-opacity="0.08"/>
-    </radialGradient>
-    <radialGradient id="cornerGlossBR" cx="238" cy="64" r="26" gradientUnits="userSpaceOnUse">
-      <stop offset="0.75" stop-color="#ffffff" stop-opacity="0.00"/>
-      <stop offset="0.94" stop-color="#bfdbfe" stop-opacity="0.03"/>
-      <stop offset="1.0" stop-color="#ffffff" stop-opacity="0.08"/>
-    </radialGradient>
-
-    <!-- Deep elevation drop shadows -->
-    <linearGradient id="shTop" x1="0" y1="0" x2="0" y2="1">
+    <!-- Uniform 8px elevation shadow reaching 0.000 opacity at 7px (strictly inside PanelView's 8px floating padding) -->
+    <linearGradient id="shTop" x1="0" y1="0" x2="0" y2="8" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>
+      <stop offset="12.5%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#000000" stop-opacity="0.015"/>
+      <stop offset="62.5%" stop-color="#000000" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.24"/>
     </linearGradient>
-    <linearGradient id="shBot" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#000000" stop-opacity="0.54"/>
+    <linearGradient id="shBot" x1="0" y1="86" x2="0" y2="94" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.24"/>
+      <stop offset="37.5%" stop-color="#000000" stop-opacity="0.09"/>
+      <stop offset="75%" stop-color="#000000" stop-opacity="0.015"/>
+      <stop offset="87.5%" stop-color="#000000" stop-opacity="0"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="shLeft" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="shLeft" x1="0" y1="0" x2="8" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0.30"/>
+      <stop offset="12.5%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#000000" stop-opacity="0.015"/>
+      <stop offset="62.5%" stop-color="#000000" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.24"/>
     </linearGradient>
-    <linearGradient id="shRight" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#000000" stop-opacity="0.30"/>
+    <linearGradient id="shRight" x1="260" y1="0" x2="268" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.24"/>
+      <stop offset="37.5%" stop-color="#000000" stop-opacity="0.09"/>
+      <stop offset="75%" stop-color="#000000" stop-opacity="0.015"/>
+      <stop offset="87.5%" stop-color="#000000" stop-opacity="0"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="shTL" cx="38" cy="38" r="38" gradientUnits="userSpaceOnUse">
-      <stop offset="0.684" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="0.685" stop-color="#000000" stop-opacity="0.28"/>
+    <radialGradient id="shTL" cx="34" cy="34" r="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0.764" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.765" stop-color="#000000" stop-opacity="0.24"/>
+      <stop offset="0.853" stop-color="#000000" stop-opacity="0.09"/>
+      <stop offset="0.941" stop-color="#000000" stop-opacity="0.015"/>
+      <stop offset="0.971" stop-color="#000000" stop-opacity="0"/>
       <stop offset="1.0" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="shTR" cx="238" cy="38" r="38" gradientUnits="userSpaceOnUse">
-      <stop offset="0.684" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="0.685" stop-color="#000000" stop-opacity="0.28"/>
+    <radialGradient id="shTR" cx="234" cy="34" r="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0.764" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.765" stop-color="#000000" stop-opacity="0.24"/>
+      <stop offset="0.853" stop-color="#000000" stop-opacity="0.09"/>
+      <stop offset="0.941" stop-color="#000000" stop-opacity="0.015"/>
+      <stop offset="0.971" stop-color="#000000" stop-opacity="0"/>
       <stop offset="1.0" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="shBL" cx="38" cy="64" r="38" gradientUnits="userSpaceOnUse">
-      <stop offset="0.684" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="0.685" stop-color="#000000" stop-opacity="0.54"/>
+    <radialGradient id="shBL" cx="34" cy="60" r="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0.764" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.765" stop-color="#000000" stop-opacity="0.24"/>
+      <stop offset="0.853" stop-color="#000000" stop-opacity="0.09"/>
+      <stop offset="0.941" stop-color="#000000" stop-opacity="0.015"/>
+      <stop offset="0.971" stop-color="#000000" stop-opacity="0"/>
       <stop offset="1.0" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="shBR" cx="238" cy="64" r="38" gradientUnits="userSpaceOnUse">
-      <stop offset="0.684" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="0.685" stop-color="#000000" stop-opacity="0.54"/>
+    <radialGradient id="shBR" cx="234" cy="60" r="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0.764" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.765" stop-color="#000000" stop-opacity="0.24"/>
+      <stop offset="0.853" stop-color="#000000" stop-opacity="0.09"/>
+      <stop offset="0.941" stop-color="#000000" stop-opacity="0.015"/>
+      <stop offset="0.971" stop-color="#000000" stop-opacity="0"/>
       <stop offset="1.0" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <!-- Main pill (12..264 x 12..90, R=26, borderless smoked obsidian glass) -->
+  <!-- Main pill (8..260 x 8..86, R=26, centers TL(34,34) TR(234,34) BL(34,60) BR(234,60)) -->
   <g id="topleft">
-    <rect x="12" y="12" width="26" height="26" fill="#000" fill-opacity="0"/>
-    <path d="M 12,38 A 26,26 0 0,1 38,12 L 38,38 Z" fill="#10141f" fill-opacity="0.58"/>
-    <path d="M 12,38 A 26,26 0 0,1 38,12 L 38,38 Z" fill="url(#cornerGlossTL)"/>
+    <rect x="8" y="8" width="26" height="26" fill="#000" fill-opacity="0"/>
+    <path d="M 8,34 A 26,26 0 0,1 34,8 L 34,34 Z" fill="#0c0f18" fill-opacity="0.57"/>
+    <path d="M 13.506,18 A 26,26 0 0,1 34,8 L 34,18 Z" fill="url(#topGloss)"/>
+    <path d="M 8,34 A 26,26 0 0,1 16,15.238 L 16,34 Z" fill="url(#leftGloss)"/>
   </g>
   <g id="top">
-    <rect x="38" y="12" width="200" height="26" fill="#10141f" fill-opacity="0.58" shape-rendering="crispEdges"/>
-    <rect x="38" y="12" width="200" height="9" fill="url(#glassTopFeather)" shape-rendering="crispEdges"/>
+    <rect x="34" y="8" width="200" height="26" fill="#0c0f18" fill-opacity="0.57" shape-rendering="crispEdges"/>
+    <rect x="34" y="8" width="200" height="10" fill="url(#topGloss)" shape-rendering="crispEdges"/>
   </g>
   <g id="topright">
-    <rect x="238" y="12" width="26" height="26" fill="#000" fill-opacity="0"/>
-    <path d="M 238,12 A 26,26 0 0,1 264,38 L 238,38 Z" fill="#10141f" fill-opacity="0.58"/>
-    <path d="M 238,12 A 26,26 0 0,1 264,38 L 238,38 Z" fill="url(#cornerGlossTR)"/>
+    <rect x="234" y="8" width="26" height="26" fill="#000" fill-opacity="0"/>
+    <path d="M 234,8 A 26,26 0 0,1 260,34 L 234,34 Z" fill="#0c0f18" fill-opacity="0.57"/>
+    <path d="M 234,8 A 26,26 0 0,1 254.494,18 L 234,18 Z" fill="url(#topGloss)"/>
+    <path d="M 252,15.238 A 26,26 0 0,1 260,34 L 252,34 Z" fill="url(#rightGloss)"/>
   </g>
 
   <g id="left">
-    <rect x="12" y="38" width="26" height="26" fill="#0b0e16" fill-opacity="0.53" shape-rendering="crispEdges"/>
-    <rect x="12" y="38" width="14" height="26" fill="url(#rimLeft)" shape-rendering="crispEdges"/>
+    <rect x="8" y="34" width="26" height="26" fill="#0c0f18" fill-opacity="0.57" shape-rendering="crispEdges"/>
+    <rect x="8" y="34" width="8" height="26" fill="url(#leftGloss)" shape-rendering="crispEdges"/>
   </g>
-  <rect id="center" x="38" y="38" width="200" height="26" fill="url(#glassBody)" shape-rendering="crispEdges"/>
+  <rect id="center" x="34" y="34" width="200" height="26" fill="#0c0f18" fill-opacity="0.57" shape-rendering="crispEdges"/>
   <g id="right">
-    <rect x="238" y="38" width="26" height="26" fill="#0b0e16" fill-opacity="0.53" shape-rendering="crispEdges"/>
-    <rect x="250" y="38" width="14" height="26" fill="url(#rimRight)" shape-rendering="crispEdges"/>
+    <rect x="234" y="34" width="26" height="26" fill="#0c0f18" fill-opacity="0.57" shape-rendering="crispEdges"/>
+    <rect x="252" y="34" width="8" height="26" fill="url(#rightGloss)" shape-rendering="crispEdges"/>
   </g>
 
   <g id="bottomleft">
-    <rect x="12" y="64" width="26" height="26" fill="#000" fill-opacity="0"/>
-    <path d="M 38,90 A 26,26 0 0,1 12,64 L 38,64 Z" fill="#07090f" fill-opacity="0.61"/>
-    <path d="M 38,90 A 26,26 0 0,1 12,64 L 38,64 Z" fill="url(#cornerGlossBL)"/>
+    <rect x="8" y="60" width="26" height="26" fill="#000" fill-opacity="0"/>
+    <path d="M 34,86 A 26,26 0 0,1 8,60 L 34,60 Z" fill="#0c0f18" fill-opacity="0.57"/>
+    <path d="M 34,86 A 26,26 0 0,1 15.238,78 L 34,78 Z" fill="url(#botGloss)"/>
+    <path d="M 16,78.762 A 26,26 0 0,1 8,60 L 16,60 Z" fill="url(#leftGloss)"/>
   </g>
   <g id="bottom">
-    <rect x="38" y="64" width="200" height="26" fill="#07090f" fill-opacity="0.61" shape-rendering="crispEdges"/>
-    <rect x="38" y="83" width="200" height="7" fill="url(#glassBotFeather)" shape-rendering="crispEdges"/>
+    <rect x="34" y="60" width="200" height="26" fill="#0c0f18" fill-opacity="0.57" shape-rendering="crispEdges"/>
+    <rect x="34" y="78" width="200" height="8" fill="url(#botGloss)" shape-rendering="crispEdges"/>
   </g>
   <g id="bottomright">
-    <rect x="238" y="64" width="26" height="26" fill="#000" fill-opacity="0"/>
-    <path d="M 264,64 A 26,26 0 0,1 238,90 L 238,64 Z" fill="#07090f" fill-opacity="0.61"/>
-    <path d="M 264,64 A 26,26 0 0,1 238,90 L 238,64 Z" fill="url(#cornerGlossBR)"/>
+    <rect x="234" y="60" width="26" height="26" fill="#000" fill-opacity="0"/>
+    <path d="M 260,60 A 26,26 0 0,1 234,86 L 234,60 Z" fill="#0c0f18" fill-opacity="0.57"/>
+    <path d="M 252.762,78 A 26,26 0 0,1 234,86 L 234,78 Z" fill="url(#botGloss)"/>
+    <path d="M 260,60 A 26,26 0 0,1 252,78.762 L 252,60 Z" fill="url(#rightGloss)"/>
   </g>
 
   <!-- KWin Blur Mask -->
   <g id="mask-topleft">
-    <rect x="288" y="12" width="26" height="26" fill="#000" fill-opacity="0"/>
-    <path d="M 288,38 A 26,26 0 0,1 314,12 L 314,38 Z" fill="#000"/>
+    <rect x="284" y="8" width="26" height="26" fill="#000" fill-opacity="0"/>
+    <path d="M 284,34 A 26,26 0 0,1 310,8 L 310,34 Z" fill="#000"/>
   </g>
-  <rect id="mask-top" x="314" y="12" width="200" height="26" fill="#000" shape-rendering="crispEdges"/>
+  <rect id="mask-top" x="310" y="8" width="200" height="26" fill="#000" shape-rendering="crispEdges"/>
   <g id="mask-topright">
-    <rect x="514" y="12" width="26" height="26" fill="#000" fill-opacity="0"/>
-    <path d="M 514,12 A 26,26 0 0,1 540,38 L 514,38 Z" fill="#000"/>
+    <rect x="510" y="8" width="26" height="26" fill="#000" fill-opacity="0"/>
+    <path d="M 510,8 A 26,26 0 0,1 536,34 L 510,34 Z" fill="#000"/>
   </g>
-  <rect id="mask-left" x="288" y="38" width="26" height="26" fill="#000" shape-rendering="crispEdges"/>
-  <rect id="mask-center" x="314" y="38" width="200" height="26" fill="#000" shape-rendering="crispEdges"/>
-  <rect id="mask-right" x="514" y="38" width="26" height="26" fill="#000" shape-rendering="crispEdges"/>
+  <rect id="mask-left" x="284" y="34" width="26" height="26" fill="#000" shape-rendering="crispEdges"/>
+  <rect id="mask-center" x="310" y="34" width="200" height="26" fill="#000" shape-rendering="crispEdges"/>
+  <rect id="mask-right" x="510" y="34" width="26" height="26" fill="#000" shape-rendering="crispEdges"/>
   <g id="mask-bottomleft">
-    <rect x="288" y="64" width="26" height="26" fill="#000" fill-opacity="0"/>
-    <path d="M 314,90 A 26,26 0 0,1 288,64 L 314,64 Z" fill="#000"/>
+    <rect x="284" y="60" width="26" height="26" fill="#000" fill-opacity="0"/>
+    <path d="M 310,86 A 26,26 0 0,1 284,60 L 310,60 Z" fill="#000"/>
   </g>
-  <rect id="mask-bottom" x="314" y="64" width="200" height="26" fill="#000" shape-rendering="crispEdges"/>
+  <rect id="mask-bottom" x="310" y="60" width="200" height="26" fill="#000" shape-rendering="crispEdges"/>
   <g id="mask-bottomright">
-    <rect x="514" y="64" width="26" height="26" fill="#000" fill-opacity="0"/>
-    <path d="M 540,64 A 26,26 0 0,1 514,90 L 514,64 Z" fill="#000"/>
+    <rect x="510" y="60" width="26" height="26" fill="#000" fill-opacity="0"/>
+    <path d="M 536,60 A 26,26 0 0,1 510,86 L 510,60 Z" fill="#000"/>
   </g>
 
-  <!-- Soft outer elevation shadows -->
+  <!-- 8px outer elevation shadow (0..268 x 0..94) -->
   <g id="shadow-topleft">
-    <rect x="0" y="0" width="38" height="38" fill="#000" fill-opacity="0"/>
-    <path d="M 0,38 L 0,0 L 38,0 L 38,12 A 26,26 0 0,0 12,38 Z" fill="url(#shTL)"/>
+    <rect x="0" y="0" width="34" height="34" fill="#000" fill-opacity="0"/>
+    <path d="M 0,34 L 0,0 L 34,0 L 34,8 A 26,26 0 0,0 8,34 Z" fill="url(#shTL)"/>
   </g>
   <g id="shadow-top">
-    <rect x="38" y="0" width="200" height="38" fill="#000" fill-opacity="0"/>
-    <rect x="38" y="0" width="200" height="12" fill="url(#shTop)"/>
+    <rect x="34" y="0" width="200" height="34" fill="#000" fill-opacity="0"/>
+    <rect x="34" y="0" width="200" height="8" fill="url(#shTop)"/>
   </g>
   <g id="shadow-topright">
-    <rect x="238" y="0" width="38" height="38" fill="#000" fill-opacity="0"/>
-    <path d="M 238,0 L 276,0 L 276,38 L 264,38 A 26,26 0 0,0 238,12 Z" fill="url(#shTR)"/>
+    <rect x="234" y="0" width="34" height="34" fill="#000" fill-opacity="0"/>
+    <path d="M 234,0 L 268,0 L 268,34 L 260,34 A 26,26 0 0,0 234,8 Z" fill="url(#shTR)"/>
   </g>
   <g id="shadow-left">
-    <rect x="0" y="38" width="38" height="26" fill="#000" fill-opacity="0"/>
-    <rect x="0" y="38" width="12" height="26" fill="url(#shLeft)"/>
+    <rect x="0" y="34" width="34" height="26" fill="#000" fill-opacity="0"/>
+    <rect x="0" y="34" width="8" height="26" fill="url(#shLeft)"/>
   </g>
-  <rect id="shadow-center" x="38" y="38" width="200" height="26" fill="#000" fill-opacity="0"/>
+  <rect id="shadow-center" x="34" y="34" width="200" height="26" fill="#000" fill-opacity="0"/>
   <g id="shadow-right">
-    <rect x="238" y="38" width="38" height="26" fill="#000" fill-opacity="0"/>
-    <rect x="264" y="38" width="12" height="26" fill="url(#shRight)"/>
+    <rect x="234" y="34" width="34" height="26" fill="#000" fill-opacity="0"/>
+    <rect x="260" y="34" width="8" height="26" fill="url(#shRight)"/>
   </g>
   <g id="shadow-bottomleft">
-    <rect x="0" y="64" width="38" height="38" fill="#000" fill-opacity="0"/>
-    <path d="M 12,64 A 26,26 0 0,0 38,90 L 38,102 L 0,102 L 0,64 Z" fill="url(#shBL)"/>
+    <rect x="0" y="60" width="34" height="34" fill="#000" fill-opacity="0"/>
+    <path d="M 8,60 A 26,26 0 0,0 34,86 L 34,94 L 0,94 L 0,60 Z" fill="url(#shBL)"/>
   </g>
   <g id="shadow-bottom">
-    <rect x="38" y="64" width="200" height="38" fill="#000" fill-opacity="0"/>
-    <rect x="38" y="90" width="200" height="12" fill="url(#shBot)"/>
+    <rect x="34" y="60" width="200" height="34" fill="#000" fill-opacity="0"/>
+    <rect x="34" y="86" width="200" height="8" fill="url(#shBot)"/>
   </g>
   <g id="shadow-bottomright">
-    <rect x="238" y="64" width="38" height="38" fill="#000" fill-opacity="0"/>
-    <path d="M 264,64 L 276,64 L 276,102 L 238,102 L 238,90 A 26,26 0 0,0 264,64 Z" fill="url(#shBR)"/>
+    <rect x="234" y="60" width="34" height="34" fill="#000" fill-opacity="0"/>
+    <path d="M 260,60 L 268,60 L 268,94 L 234,94 L 234,86 A 26,26 0 0,0 260,60 Z" fill="url(#shBR)"/>
   </g>
 
-  <rect id="hint-stretch-borders" x="0" y="106" width="4" height="4" fill="#000" fill-opacity="0"/>
-  <rect id="hint-top-margin" x="136" y="12" width="4" height="1" fill="#000" fill-opacity="0"/>
-  <rect id="hint-bottom-margin" x="136" y="89" width="4" height="1" fill="#000" fill-opacity="0"/>
-  <rect id="hint-left-margin" x="12" y="48" width="14" height="4" fill="#000" fill-opacity="0"/>
-  <rect id="hint-right-margin" x="250" y="48" width="14" height="4" fill="#000" fill-opacity="0"/>
+  <rect id="hint-stretch-borders" x="0" y="100" width="4" height="4" fill="#000" fill-opacity="0"/>
+  <rect id="hint-top-margin" x="132" y="8" width="4" height="1" fill="#000" fill-opacity="0"/>
+  <rect id="hint-bottom-margin" x="132" y="85" width="4" height="1" fill="#000" fill-opacity="0"/>
+  <rect id="hint-left-margin" x="8" y="44" width="14" height="4" fill="#000" fill-opacity="0"/>
+  <rect id="hint-right-margin" x="246" y="44" width="14" height="4" fill="#000" fill-opacity="0"/>
 
-  <rect id="thick-hint-top-margin" x="148" y="12" width="4" height="1" fill="#000" fill-opacity="0"/>
-  <rect id="thick-hint-bottom-margin" x="148" y="89" width="4" height="1" fill="#000" fill-opacity="0"/>
-  <rect id="thick-hint-left-margin" x="12" y="54" width="14" height="4" fill="#000" fill-opacity="0"/>
-  <rect id="thick-hint-right-margin" x="250" y="54" width="14" height="4" fill="#000" fill-opacity="0"/>
+  <rect id="thick-hint-top-margin" x="144" y="8" width="4" height="1" fill="#000" fill-opacity="0"/>
+  <rect id="thick-hint-bottom-margin" x="144" y="85" width="4" height="1" fill="#000" fill-opacity="0"/>
+  <rect id="thick-hint-left-margin" x="8" y="50" width="14" height="4" fill="#000" fill-opacity="0"/>
+  <rect id="thick-hint-right-margin" x="246" y="50" width="14" height="4" fill="#000" fill-opacity="0"/>
 
-  <rect id="shadow-hint-top-margin" x="136" y="0" width="4" height="12" fill="#000" fill-opacity="0"/>
-  <rect id="shadow-hint-bottom-margin" x="136" y="90" width="4" height="12" fill="#000" fill-opacity="0"/>
-  <rect id="shadow-hint-left-margin" x="0" y="48" width="12" height="4" fill="#000" fill-opacity="0"/>
-  <rect id="shadow-hint-right-margin" x="264" y="48" width="12" height="4" fill="#000" fill-opacity="0"/>
+  <rect id="shadow-hint-top-margin" x="132" y="0" width="4" height="8" fill="#000" fill-opacity="0"/>
+  <rect id="shadow-hint-bottom-margin" x="132" y="86" width="4" height="8" fill="#000" fill-opacity="0"/>
+  <rect id="shadow-hint-left-margin" x="0" y="44" width="8" height="4" fill="#000" fill-opacity="0"/>
+  <rect id="shadow-hint-right-margin" x="260" y="44" width="8" height="4" fill="#000" fill-opacity="0"/>
 </svg>

@@ -1,9 +1,0 @@
-/home/omkar/.gemini/antigravity/scratch/apple-desktop-menu/build/CMakeFiles/org_applemenu.dir
-/home/omkar/.gemini/antigravity/scratch/apple-desktop-menu/build/CMakeFiles/edit_cache.dir
-/home/omkar/.gemini/antigravity/scratch/apple-desktop-menu/build/CMakeFiles/rebuild_cache.dir
-/home/omkar/.gemini/antigravity/scratch/apple-desktop-menu/build/CMakeFiles/list_install_components.dir
-/home/omkar/.gemini/antigravity/scratch/apple-desktop-menu/build/CMakeFiles/install.dir
-/home/omkar/.gemini/antigravity/scratch/apple-desktop-menu/build/CMakeFiles/install/local.dir
-/home/omkar/.gemini/antigravity/scratch/apple-desktop-menu/build/CMakeFiles/install/strip.dir
-/home/omkar/.gemini/antigravity/scratch/apple-desktop-menu/build/CMakeFiles/org_applemenu_autogen_timestamp_deps.dir
-/home/omkar/.gemini/antigravity/scratch/apple-desktop-menu/build/CMakeFiles/org_applemenu_autogen.dir
